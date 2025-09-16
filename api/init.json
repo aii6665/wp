@@ -1,0 +1,146 @@
+{
+  "homeInfo": {
+    "title": "首页",
+    "href": "page/home.html"
+  },
+  "logoInfo": {
+    "title": "大学设备管理",
+    "image": "images/277.jpg",
+    "href": ""
+  },
+  "menuInfo": [
+    {
+      "title": "常规管理",
+      "icon": "fa fa-address-book",
+      "href": "",
+      "target": "_self",
+      "child": [
+        {
+          "title": "首页",
+          "href": "page/home.html",
+          "icon": "fa fa-home",
+          "target": "_self"
+        },
+        {
+          "title": "设备信息管理",
+          "href": "",
+          "icon": "fa fa-search",
+          "target": "_self",
+          "child": [
+          {
+            "title": "信息录入",
+            "href": "模块1/addUser.html",
+            "icon": "fa fa-plus-square-o",
+            "target": "_self"
+          }, {
+		    "title": "设备分类管理",
+		    "href": "模块1/findUser.html",
+		    "icon": "fa fa-search",
+		    "target": "_self"
+		  },{
+            "title": "设备信息查询",
+            "href": "模块1/User.html",
+            "icon": "fa fa-search",
+            "target": "_self"
+          }
+        ]
+        },
+        {
+          "title": "设备采购与入库",
+          "href": "",
+          "icon": "fa fa-institution",
+          "target": "_self",
+          "child": [
+            {
+              "title": "采购申请需求",
+              "href": "模块2/add.html",
+              "icon": "fa fa-plus-square-o",
+              "target": "_self"
+            }, {
+              "title": "设备入库登记",
+              "href": "模块2/addMajor.html",
+              "icon": "fa fa-plus-circle",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "设备领用与归还",
+          "href": "",
+          "icon": "fa fa-male",
+          "target": "_self",
+          "child": [
+            {
+              "title": "领用申请",
+              "href": "模块3/addMember.html",
+              "icon": "fa fa-plus-circle",
+              "target": "_self"
+            }, {
+              "title": "设备归还与验收",
+              "href": "模块3/findMember.html",
+              "icon": "fa fa-search-plus",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "设备维护与维修",
+          "href": "",
+          "icon": "fa fa-trophy",
+          "target": "_self",
+          "child": [
+            {
+              "title": "故障报修与维修",
+              "href": "模块4/addCompet.html",
+              "icon": "fa fa-plus-square-o",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "设备报废与处置",
+          "href": "",
+          "icon": "fa fa-paw",
+          "target": "_self",
+          "child": [
+            {
+              "title": "设备报废与处置 ",
+              "href": "模块5/addCredit.html",
+              "icon": "fa fa-plus-circle",
+              "target": "_self"
+            }, {
+              "title": " 报废处置",
+              "href": "模块5/findCredit.html",
+              "icon": "fa fa-search-plus",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "系统管理",
+          "href": "",
+          "icon": "fa fa-eye",
+          "target": "_self",
+          "child": [
+            {
+              "title": "用户建立",
+              "href": "模块6/k.html",
+              "icon": "fa fa-plus-square-o",
+              "target": "_self"
+            }, {
+              "title": "用户删除",
+              "href": "模块6/l.html",
+              "icon": "fa fa-search",
+              "target": "_self"
+            }, {
+              "title": "用户查询",
+              "href": "模块6/m.html",
+              "icon": "fa fa-search",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
